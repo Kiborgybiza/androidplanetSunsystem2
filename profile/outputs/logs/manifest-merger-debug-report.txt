@@ -1,0 +1,62 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:2:1-31:12
+INJECTED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:2:1-31:12
+	package
+		INJECTED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:5:22-64
+uses-permission#android.permission.CAMERA
+ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:6:5-65
+	android:name
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:6:22-62
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:7:5-77
+	android:name
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:7:22-74
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:8:22-76
+uses-feature#android.hardware.camera
+ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:9:5-11:36
+	android:required
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:11:9-33
+	android:name
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:10:9-47
+application
+ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:13:5-29:19
+receiver#ru.example.planetcatalog.data.reminder.ClassReminderReceiver
+ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:15:9-17:40
+	android:exported
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:17:13-37
+	android:name
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:16:13-88
+provider#androidx.core.content.FileProvider
+ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:20:9-28:20
+	android:grantUriPermissions
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:24:13-47
+	android:authorities
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:22:13-64
+	android:exported
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:23:13-37
+	android:name
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:21:13-62
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:25:13-27:54
+	android:resource
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:27:17-51
+	android:name
+		ADDED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:26:17-67
+uses-sdk
+INJECTED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml
+INJECTED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml

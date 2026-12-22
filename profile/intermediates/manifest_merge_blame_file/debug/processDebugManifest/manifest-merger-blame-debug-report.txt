@@ -1,0 +1,59 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="ru.example.planetcatalog.profile" >
+4
+5    <uses-sdk android:minSdkVersion="24" />
+6
+7    <!-- Модуль сам объявляет разрешения, необходимые его функциям. -->
+8    <uses-permission android:name="android.permission.INTERNET" />
+8-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:5:5-67
+8-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:5:22-64
+9    <uses-permission android:name="android.permission.CAMERA" />
+9-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:6:5-65
+9-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:6:22-62
+10    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+10-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:7:5-77
+10-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:7:22-74
+11    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+11-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:8:5-79
+11-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:8:22-76
+12
+13    <uses-feature
+13-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:9:5-11:36
+14        android:name="android.hardware.camera"
+14-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:10:9-47
+15        android:required="false" />
+15-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:11:9-33
+16
+17    <application>
+17-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:13:5-29:19
+18
+19        <!-- Полное имя класса не зависит от namespace library-модуля. -->
+20        <receiver
+20-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:15:9-17:40
+21            android:name="ru.example.planetcatalog.data.reminder.ClassReminderReceiver"
+21-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:16:13-88
+22            android:exported="false" />
+22-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:17:13-37
+23
+24        <!-- Камера и просмотрщик получают доступ только к выбранному приватному файлу. -->
+25        <provider
+25-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:20:9-28:20
+26            android:name="androidx.core.content.FileProvider"
+26-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:21:13-62
+27            android:authorities="${applicationId}.fileprovider"
+27-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:22:13-64
+28            android:exported="false"
+28-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:23:13-37
+29            android:grantUriPermissions="true" >
+29-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:24:13-47
+30            <meta-data
+30-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:25:13-27:54
+31                android:name="android.support.FILE_PROVIDER_PATHS"
+31-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:26:17-67
+32                android:resource="@xml/file_paths" />
+32-->D:\fuck\6PlanetCatalogModule\profile\src\main\AndroidManifest.xml:27:17-51
+33        </provider>
+34    </application>
+35
+36</manifest>
